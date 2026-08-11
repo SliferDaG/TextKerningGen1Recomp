@@ -1,0 +1,19 @@
+{
+  "id": "variable_width_kerning",
+  "name": "Variable-Width Kerning",
+  "version": "1.0.0",
+  "api": 2,
+  "entry": "main.lua",
+  "profile": "content",
+  "category": "GRAPHICS",
+  "game_version": ">=0.0.0-0 <2.0.0",
+  "priority": 100,
+  "dependencies": [],
+  "optional_dependencies": [],
+  "conflicts": [],
+  "permissions": [
+    "engine_internals"
+  ],
+  "description": "Gives skinny glyphs (i, l, j, t, u, v, h, n, y, space and some punctuation) a tighter advance so the monospaced tile font reads like a variable-width one, reclaiming space in every text box, menu and battle line. Pure engine hook, no assets.",
+  "github": "SliferDaG/TextKerningGen1Recomp"
+}
