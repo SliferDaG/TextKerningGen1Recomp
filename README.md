@@ -2,6 +2,13 @@
 
 Turns the Gen 1 recomp's monospaced tile font into a variable-width one.
 
+THIS WAS MAINLY CREATED TO SUPPORT OTHER MODS THAT CHANGE TEXT.
+The purpose of this mod is to conserve space when displaying text in
+bryanthaboi's Gen 1 Recomp so that each line can house a little more text. 
+Using this alone without any mods that require it will simply result in
+less random s p a c e s  b e t w e e n  l e t t e r s and more space
+at the end of a line. 
+
 Every glyph in the GameBoy font normally advances a flat 8 pixels, so a
 one-pixel-wide `i` takes exactly as much room as a `w`. This mod trims the
 advance of the skinny glyphs (and nudges a few so the saved space is balanced
